@@ -57,7 +57,7 @@ With the newly patched ctags binary, you can use a bunch of newly supported flag
     Inheritance information; Adds the `inherits` field like: `inherits:RuntimeException,ExceptionInterface`
         
 * **-m**<br>
-    Implementation information; Adds the `implementation` field like: implementation:abstract
+    Implementation information; Adds the `implementation` field like: `implementation:abstract`
 
 * **-S**<br>
     Signature of routine; Adds the `signature` field like: `signature:($a, $b)`
