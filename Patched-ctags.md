@@ -1,12 +1,15 @@
 The PHP support of the current [ctags release (5.8)](http://ctags.sourceforge.net/) does not have support for new features of current PHP releases like namespaces, traits or old features like interfaces. There's a [patch](http://sourceforge.net/p/ctags/patches/83/) available that reimplements PHP support from scratch that have vastly improved language feature support and more robust in parsing, more details on the [mailing list](http://sourceforge.net/mailarchive/message.php?msg_id=30749245).
 If you want to use the patch you will have to build a new ctags binary from source with the patch applied.
 
+## Windows binary
+There's a pre-build binary built from the patched source of ctags inside [/bin](https://github.com/shawncplus/phpcomplete.vim/blob/master/bin/) directory.
+
 ## Software you will need
 1. svn
 2. gcc
 3. autoconf
 
-On debian based systems the package `build-essential` will install most of these, on the top of that install `subversion` and `autoconf`. On Fedora install `@development-tools`.
+On debian based systems the package `build-essential` will install most of these, on the top of that install `subversion` and `autoconf`. On Fedora install `@development-tools`. If you are on windows, you can use the  [MinGW](http://www.mingw.org/) project that will provide the necessary binaries for the build.
 
 ## Building ctags with the patch
 1. Download the current trunk of ctags with svn:
