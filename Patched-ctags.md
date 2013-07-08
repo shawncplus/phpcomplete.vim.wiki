@@ -14,7 +14,7 @@ On debian based systems the package `build-essential` will install most of these
 ## Building ctags with the patch
 1. Download the current trunk of ctags with svn:
 
-        svn checkout http://svn.code.sf.net/p/ctags/code/trunk ctags-trunk
+        svn checkout https://svn.code.sf.net/p/ctags/code/trunk ctags-trunk
 2. Download and apply the patch:
 
     The original patch uses `'...'` in the signature field when string parameters are detected. I think this is suboptimal so i changed the patch to include the full string in the place of the `...`.
