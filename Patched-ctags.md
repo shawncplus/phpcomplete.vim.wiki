@@ -4,14 +4,24 @@ If you want to use the patch you will have to build a new ctags binary from sour
 ## Windows binary
 There's a pre-build binary built from the patched source of ctags inside [/bin](https://github.com/shawncplus/phpcomplete.vim/blob/master/bin/) directory.
 
-## Software you will need
+## Homebrew for OSX users
+OSX users can use homebrew with a custom formula to build and install the patched ctags. Use the following commands in terminal.
+
+    cd /usr/local/Library/Formula
+    curl https://gist.github.com/cweagans/6141478/raw/aea352bf2914832515a5a1f3529e830c7b97c468/- | git apply
+    brew install ctags --HEAD
+This will patch the existing ctags Formula to include the new php parser patch too.
+Kudos for [@cweagans](https://github.com/cweagans) for the Forumla patch and the snippet above.
+
+## Compiling from source
+### Software you will need
 1. svn
 2. gcc
 3. autoconf
 
 On debian based systems the package `build-essential` will install most of these, on the top of that install `subversion` and `autoconf`. On Fedora install `@development-tools`. If you are on windows, you can use the  [MinGW](http://www.mingw.org/) project that will provide the necessary binaries for the build.
 
-## Building ctags with the patch
+### Building ctags with the patch
 1. Download the current trunk of ctags with svn:
 
         svn checkout https://svn.code.sf.net/p/ctags/code/trunk ctags-trunk
