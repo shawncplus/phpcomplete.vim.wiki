@@ -16,6 +16,7 @@ On debian based systems the package `build-essential` will install what you need
 
         wget "https://github.com/shawncplus/phpcomplete.vim/blob/master/misc/ctags-better-php-parser.tar.bz2?raw=true" -O ctags-better-php-parser.tar.bz2
     Extract the sources (will create a directory called ctags)
+
         tar xvjf ctags-better-php-parser.tar.bz2
 2. Compile ctags
 
