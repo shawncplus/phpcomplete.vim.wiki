@@ -12,7 +12,7 @@ There's a pre-build binary built from the patched source of ctags inside [/bin](
 On debian based systems the package `build-essential` will install what you need. On Fedora install `@development-tools`. If you are on windows, you can use the  [MinGW](http://www.mingw.org/) project that will provide the necessary binaries for the build.
 
 ### Building ctags from source
-1. Download and extract the source:
+1. Download the sources:
 
         wget "https://github.com/shawncplus/phpcomplete.vim/blob/master/misc/ctags-better-php-parser.tar.bz2?raw=true" -O ctags-better-php-parser.tar.bz2
     Extract the sources (will create a directory called ctags)
