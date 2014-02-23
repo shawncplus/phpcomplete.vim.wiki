@@ -36,7 +36,7 @@ On debian based systems the package `build-essential` will install what you need
 OSX users can use homebrew with a custom formula to build and install the patched ctags. Use the following commands in terminal. This formula will only apply the [original patch](http://sourceforge.net/mailarchive/message.php?msg_id=30749245) posted to the ctags mailing list.
 
     cd /usr/local/Library/Formula
-    curl https://gist.github.com/cweagans/6141478/raw/aea352bf2914832515a5a1f3529e830c7b97c468/- | git apply
+    curl https://gist.githubusercontent.com/cweagans/6141478/raw/aea352bf2914832515a5a1f3529e830c7b97c468/- | git apply
     brew install ctags --HEAD
 This will patch the existing ctags Formula to include the new php parser patch too.
 Kudos for [@cweagans](https://github.com/cweagans) for the Forumla patch and the snippet above.
