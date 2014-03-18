@@ -32,14 +32,16 @@ On debian based systems the package `build-essential` will install what you need
 4. Check your installed ctags
     Run `ctags --version` and if you see `Exuberant Ctags Development` you are probably running your newly built ctags binary.
 
-## Homebrew recipe for OSX users
-OSX users can use homebrew with a custom formula to build and install the patched ctags. Use the following commands in terminal. This formula will only apply the [original patch](http://sourceforge.net/mailarchive/message.php?msg_id=30749245) posted to the ctags mailing list.
+## Homebrew formula for OSX users
+OSX users can use homebrew with a custom formula to build and install the patched ctags. Use the following commands in terminal.
 
-    cd /usr/local/Library/Formula
-    curl https://gist.githubusercontent.com/cweagans/6141478/raw/aea352bf2914832515a5a1f3529e830c7b97c468/- | git apply
-    brew install ctags --HEAD
-This will patch the existing ctags Formula to include the new php parser patch too.
-Kudos for [@cweagans](https://github.com/cweagans) for the Forumla patch and the snippet above.
+    cd /usr/local/Library/Formula/
+    wget https://gist.githubusercontent.com/complex857/9570127/raw/8b71bf4f6cb12c8e3f483c2f61f43f99d8f7835f/ctags-better-php.rb
+    brew install ctags-better-php
+
+This formula will build the patched sources from this git repo.
+You might need to write out the `/usr/local/bin/ctags` depending on your `$PATH` when invoking the newly built binary.
+If homebrew complains that there's already a `"ctags"` (built previously from the original `ctags` formula) follow the instructions and run `brew link --overwrite ctags-better-php` to replace it.
 
 # Using patched ctags
 With the newly patched ctags binary, you can use a bunch of newly supported flags to add extra fields to your tags. You can enable these when running ctags like this:
