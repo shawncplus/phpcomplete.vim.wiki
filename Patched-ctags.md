@@ -39,7 +39,7 @@ OSX users can use homebrew with a custom formula to build and install the patche
     wget https://gist.githubusercontent.com/complex857/9570127/raw/8b71bf4f6cb12c8e3f483c2f61f43f99d8f7835f/ctags-better-php.rb
     brew install ctags-better-php
 
-This formula will build the patched sources from [the this git repo](https://github.com/shawncplus/phpcomplete.vim/blob/master/misc/ctags-better-php-parser.tar.bz2).
+This formula will build the patched sources from [the source bundle under `misc/`](https://github.com/shawncplus/phpcomplete.vim/blob/master/misc/ctags-better-php-parser.tar.bz2).
 You might need to write out the `/usr/local/bin/ctags` depending on your `$PATH` when invoking the newly built binary.
 If homebrew complains that there's already a `"ctags"` (built previously from the original `ctags` formula) follow the instructions and run `brew link --overwrite ctags-better-php` to replace it.
 
