@@ -35,8 +35,7 @@ On debian based systems the package `build-essential` will install what you need
 ## Homebrew formula for OSX users
 OSX users can use homebrew with a custom formula to build and install the patched ctags. Use the following commands in terminal.
 
-    cd /usr/local/Library/Formula/
-    wget https://gist.githubusercontent.com/complex857/9570127/raw/8b71bf4f6cb12c8e3f483c2f61f43f99d8f7835f/ctags-better-php.rb
+    curl https://gist.githubusercontent.com/complex857/9570127/raw/8b71bf4f6cb12c8e3f483c2f61f43f99d8f7835f/ctags-better-php.rb > /usr/local/Library/Formula/ctags-better-php.rb
     brew install ctags-better-php
 
 This formula will build the patched sources from [the source bundle under `misc/`](https://github.com/shawncplus/phpcomplete.vim/blob/master/misc/ctags-better-php-parser.tar.bz2).
