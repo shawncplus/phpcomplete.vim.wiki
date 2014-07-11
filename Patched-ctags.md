@@ -14,10 +14,10 @@ On debian based systems the package `build-essential` will install what you need
 ### Building ctags from source
 1. Download the sources:
 
-        wget "https://github.com/shawncplus/phpcomplete.vim/blob/master/misc/ctags-better-php-parser.tar.bz2?raw=true" -O ctags-better-php-parser.tar.bz2
+        wget "hhttps://github.com/shawncplus/phpcomplete.vim/raw/master/misc/ctags-5.8_better_php_parser.tar.gz" -O ctags-5.8_better_php_parser.tar.gz
     Extract the sources (will create a directory called ctags)
 
-        tar xvjf ctags-better-php-parser.tar.bz2
+        tar xvjf ctags-5.8_better_php_parser.tar.gz
 2. Compile ctags
 
         ./configure
@@ -35,7 +35,7 @@ On debian based systems the package `build-essential` will install what you need
 ## Homebrew formula for OSX users
 OSX users can use homebrew with a custom formula to build and install the patched ctags. Use the following commands in terminal.
 
-    curl https://gist.githubusercontent.com/complex857/9570127/raw/8b71bf4f6cb12c8e3f483c2f61f43f99d8f7835f/ctags-better-php.rb > /usr/local/Library/Formula/ctags-better-php.rb
+    curl https://gist.githubusercontent.com/complex857/9570127/raw/dec0f388be51d9ab6888db6d0ee3e82dfc37837c/ctags-better-php.rb > /usr/local/Library/Formula/ctags-better-php.rb
     brew install ctags-better-php
 
 This formula will build the patched sources from [the source bundle under `misc/`](https://github.com/shawncplus/phpcomplete.vim/blob/master/misc/ctags-better-php-parser.tar.bz2).
