@@ -1,5 +1,5 @@
 The PHP support of the current [ctags release (5.8)](http://ctags.sourceforge.net/) does not have support for new features of current PHP releases like namespaces, traits or old features like interfaces. Without support for these in the tag files the plugins accuracy and general usefulness greatly reduced if your code base use these features. Fortunately there's a [ctag fork](https://github.com/b4n/ctags/tree/better-php-parser) with a much improved php parser created by [@b4n](https://github.com/b4n) (Many kudos for this @b4n), that can provide much better tag files for the plugin to use.
-The patched ctags sources can be found at the [/misc/ctags-better-php-parser.tar.bz2](https://github.com/shawncplus/phpcomplete.vim/blob/master/misc/ctags-better-php-parser.tar.bz2).
+The patched ctags sources can be found at the [/misc/ctags-5.8_better_php_parser.tar.gz](https://github.com/shawncplus/phpcomplete.vim/raw/master/misc/ctags-5.8_better_php_parser.tar.gz).
 
 ## Windows binary
 There's a pre-build binary built from the patched source of ctags inside [/bin](https://github.com/shawncplus/phpcomplete.vim/blob/master/bin/) directory.
@@ -14,7 +14,7 @@ On debian based systems the package `build-essential` will install what you need
 ### Building ctags from source
 1. Download the sources:
 
-        wget "hhttps://github.com/shawncplus/phpcomplete.vim/raw/master/misc/ctags-5.8_better_php_parser.tar.gz" -O ctags-5.8_better_php_parser.tar.gz
+        wget "https://github.com/shawncplus/phpcomplete.vim/raw/master/misc/ctags-5.8_better_php_parser.tar.gz" -O ctags-5.8_better_php_parser.tar.gz
     Extract the sources (will create a directory called ctags)
 
         tar xvjf ctags-5.8_better_php_parser.tar.gz
