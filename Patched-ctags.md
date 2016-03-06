@@ -1,4 +1,7 @@
-The PHP support of the current [ctags release (5.8)](http://ctags.sourceforge.net/) does not have support for new features of current PHP releases like namespaces, traits or old features like interfaces. Without support for these in the tag files the plugins accuracy and general usefulness greatly reduced if your code base use these features. Fortunately there's a [ctag fork](https://github.com/b4n/ctags/tree/better-php-parser) with a much improved php parser created by [@b4n](https://github.com/b4n) (Many kudos for this @b4n), that can provide much better tag files for the plugin to use.
+The PHP support of the current [ctags release (5.8)](http://ctags.sourceforge.net/) does not have support for new features of current PHP releases like namespaces, traits or old features like interfaces. Without support for these in the tag files the plugins accuracy and general usefulness greatly reduced if your code base use these features. 
+
+Fortunately there's some effort to revive it named the [universal-ctags](https://ctags.io/) with a much improved php parser, that can provide much better tag files for the plugin to use. This page describes the install of an older [fork of ctags](https://github.com/b4n/ctags/tree/better-php-parser) created by [@b4n](https://github.com/b4n) (Many kudos @b4n), but either of these should work better than the last stable exuberant-ctags. Both of these have the same command line interface so the use of them is the same.
+
 The patched ctags sources can be found at the [/misc/ctags-5.8_better_php_parser.tar.gz](https://github.com/shawncplus/phpcomplete.vim/raw/master/misc/ctags-5.8_better_php_parser.tar.gz).
 
 ## Windows binary
