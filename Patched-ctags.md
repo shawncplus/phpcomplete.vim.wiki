@@ -1,0 +1,1 @@
+This page moved to [Getting better tags](https://github.com/shawncplus/phpcomplete.vim/wiki/Getting-better-tags).
