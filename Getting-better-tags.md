@@ -7,11 +7,10 @@ Without support for these in the tag files the plugins accuracy and general usef
 Aka [ctags.io](https://ctags.io/) project. This project aims to revive the old exuberant cta gs project and have a good php parser. There's some issues with the generated extra fields in tags though, namely they have the `\` between namespaces and classes escaped to `\\`. Please refer to [#815](https://github.com/universal-ctags/ctags/issues/815).
 For installing instructions, please see: https://github.com/universal-ctags/ctags#how-to-build-and-install
 
-If you are going to use this generator, the following flags are known to be working well:
-```
-ctags -R --fields=+aimlS --languages=php
-
-```
+    If you are going to use this generator, the following flags are known to be working well:
+    ```
+    ctags -R --fields=+aimlS --languages=php 
+    ```
 
 * **[phpctags](https://github.com/vim-php/phpctags)**<br>
 This generator should work out of the box, written in php and supports new features pretty well.
