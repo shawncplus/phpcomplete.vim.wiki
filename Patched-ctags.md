@@ -1,6 +1,24 @@
-The PHP support of the current [ctags release (5.8)](http://ctags.sourceforge.net/) does not have support for new features of current PHP releases like namespaces, traits or old features like interfaces. Without support for these in the tag files the plugins accuracy and general usefulness greatly reduced if your code base use these features. 
+# Replacing your system default ctags
+If you happen to have a ctags shipped with your operating system or with your development environment, chances are its a really outdated version of the old exuberant-ctags project [last release (5.8)](http://ctags.sourceforge.net/). This version does not have support for new features of current PHP releases like namespaces, traits or old features like interfaces.
 
-Fortunately there's some effort to revive it named the [universal-ctags](https://ctags.io/) with a much improved php parser, that can provide much better tag files for the plugin to use. This page describes the install of an older [fork of ctags](https://github.com/b4n/ctags/tree/better-php-parser) created by [@b4n](https://github.com/b4n) (Many kudos @b4n), but either of these should work better than the last stable exuberant-ctags. Both of these have the same command line interface so the use of them is the same.
+Without support for these in the tag files the plugins accuracy and general usefulness greatly reduced if your code base use these features. Fortunately you have multiple options to remedy this:
+
+*  **[universal ctags](https://ctags.io/)**<br>
+Aka [ctags.io](https://ctags.io/) project. This project aims to revive the old exuberant cta gs project and have a good php parser. There's some issues with the generated extra fields in tags though, namely they have the `\` between namespaces and classes escaped to `\\`. Please refer to [#815](https://github.com/universal-ctags/ctags/issues/815).
+For installing instructions, please see: https://github.com/universal-ctags/ctags#how-to-build-and-install
+
+If you are going to use this generator, the following flags are known to be working well:
+```
+ctags -R --fields=+aimlS --languages=php
+
+```
+
+* **[phpctags](https://github.com/vim-php/phpctags)**<br>
+This generator should work out of the box, written in php and supports new features pretty well.
+
+* **old "patched ctags"**<br>
+Patches created before the ctags.io project for the old exuberant ctags by created by [@b4n](https://github.com/b4n) (Many kudos @b4n), have almost all the same features as ctags.io have but without the namespace `\\` issues.
+For installation instructions please read on.
 
 The patched ctags sources can be found at the [/misc/ctags-5.8_better_php_parser.tar.gz](https://github.com/shawncplus/phpcomplete.vim/raw/master/misc/ctags-5.8_better_php_parser.tar.gz).
 
@@ -18,9 +36,18 @@ On debian based systems the package `build-essential` will install what you need
 1. Download the sources:
 
         wget "https://github.com/shawncplus/phpcomplete.vim/raw/master/misc/ctags-5.8_better_php_parser.tar.gz" -O ctags-5.8_better_php_parser.tar.gz
+
+    OR
+        
+        wget https://github.com/b4n/ctags/archive/better-php-parser.zip
     Extract the sources (will create a directory called ctags)
 
         tar xvf ctags-5.8_better_php_parser.tar.gz
+
+    OR
+
+        unzip better-php-parser.zip
+
 2. Compile ctags
 
         ./configure
@@ -41,7 +68,7 @@ OSX users can use homebrew with a custom formula to build and install the patche
     curl https://raw.githubusercontent.com/shawncplus/phpcomplete.vim/master/misc/ctags-better-php.rb > /usr/local/Library/Formula/ctags-better-php.rb
     brew install ctags-better-php
 
-This formula will build the patched sources from [the source bundle under `misc/`](https://github.com/shawncplus/phpcomplete.vim/raw/master/misc/ctags-5.8_better_php_parser.tar.gz).
+This formula will build the patched sources from [the source bundle under `misc/`](https://github.com/shawncplus/phpcomplete.vim/raw/master/misc/ctags-5.8_better_php_parser.tar.gz), or you can use [@b4n's branch](https://github.com/b4n/ctags/tree/better-php-parser) directly, just extract the [zipped version](https://github.com/b4n/ctags/archive/better-php-parser.zip)
 You might need to write out the `/usr/local/bin/ctags` depending on your `$PATH` when invoking the newly built binary.
 If homebrew complains that there's already a `"ctags"` (built previously from the original `ctags` formula) follow the instructions and run `brew link --overwrite ctags-better-php` to replace it.
 
@@ -49,7 +76,7 @@ If homebrew complains that there's already a `"ctags"` (built previously from th
 With the newly patched ctags binary, you can use a bunch of newly supported flags to add extra fields to your tags. You can enable these when running ctags like this:
     
     cd /path/to/your/projects/root
-    ctags -R --fields=+aimS --languages=php
+    ctags -R --fields=+laimS --languages=php
 
 * **-a**<br>
     Access (or export) of class members; Adds the `access` field like: `access: public`
