@@ -32,23 +32,20 @@ There's a pre-build binary built from the patched source of ctags inside [/bin](
 On debian based systems the package `build-essential` will install what you need. On Fedora install `@development-tools`. If you are on windows, you can use the  [MinGW](http://www.mingw.org/) project that will provide the necessary binaries for the build.
 
 ### Building ctags from source
-1. Download the sources:
+1. Download and extract the sources:
 
         wget "https://github.com/shawncplus/phpcomplete.vim/raw/master/misc/ctags-5.8_better_php_parser.tar.gz" -O ctags-5.8_better_php_parser.tar.gz
-
-    OR
-        
-        wget https://github.com/b4n/ctags/archive/better-php-parser.zip
-    Extract the sources (will create a directory called ctags)
-
         tar xvf ctags-5.8_better_php_parser.tar.gz
-
+        cd ctags
     OR
 
+        wget https://github.com/b4n/ctags/archive/better-php-parser.zip
         unzip better-php-parser.zip
+        cd ctags-better-php-parser
 
 2. Compile ctags
 
+        autoreconf -fi
         ./configure
         make
 3. Install ctags:
