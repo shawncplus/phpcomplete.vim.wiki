@@ -1,1 +1,2 @@
 This page moved to [Getting better tags](https://github.com/shawncplus/phpcomplete.vim/wiki/Getting-better-tags).
+<meta http-equiv="refresh" content="5; url=https://github.com/shawncplus/phpcomplete.vim/wiki/Getting-better-tags">
