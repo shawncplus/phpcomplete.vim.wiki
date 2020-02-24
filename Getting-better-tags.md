@@ -4,12 +4,11 @@ If you happen to have a ctags shipped with your operating system or with your de
 Without support for these in the tag files the plugins accuracy and general usefulness greatly reduced if your code base use these features. Fortunately you have multiple options to remedy this:
 
 *  **[universal ctags](https://ctags.io/)**<br>
-Aka [ctags.io](https://ctags.io/) project. This project aims to revive the old exuberant ctags project and have a good php parser. There's some issues with the generated extra fields in tags though, namely they have the `\` between namespaces and classes escaped to `\\`. Please refer to [#815](https://github.com/universal-ctags/ctags/issues/815).
-For installing instructions, please see: https://github.com/universal-ctags/ctags#how-to-build-and-install
+Aka [ctags.io](https://ctags.io/) project. This project aims to revive the old exuberant ctags project and have a good php parser. For installing instructions, please see: https://github.com/universal-ctags/ctags#how-to-build-and-install
 
     If you are going to use this generator, the following flags are known to be working well:
     ```
-    ctags -R --fields=+aimlS --languages=php 
+    ctags -R --fields=+aimlS --languages=php --output-format=e-ctags
     ```
 
 * **[phpctags](https://github.com/vim-php/phpctags)**<br>
